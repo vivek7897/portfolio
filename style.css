@@ -492,3 +492,97 @@ html{
     padding:50px 30px;
   }
 }
+@media (max-width: 600px) {
+
+  header{
+    padding:15px 18px;
+  }
+
+  .logo{
+    font-size:22px;
+  }
+
+  nav a{
+    font-size:18px;
+  }
+
+  .hero{
+    padding:40px 20px;
+    min-height:auto;
+    background:linear-gradient(160deg,#e0ecff,#ffffff);
+  }
+
+  .hero-text h1{
+    font-size:32px;
+  }
+
+  .hero-text h3{
+    font-size:18px;
+  }
+
+  .hero-text p{
+    font-size:15px;
+  }
+
+  .buttons{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    align-items:center;
+  }
+
+  .profile{
+    width:160px;
+    margin-top:25px;
+  }
+}
+@media (max-width: 600px){
+  .skills div,
+  .card,
+  .timeline-card,
+  .contact-card{
+    width:100%;
+    max-width:100%;
+    margin:12px 0;
+  }
+
+  .timeline{
+    grid-template-columns:1fr;
+  }
+
+  .skills{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .projects{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+  }
+}
+@media (max-width: 600px){
+  #about{
+    margin:30px 15px;
+    padding:40px 20px;
+  }
+
+  #about h2{
+    font-size:28px;
+  }
+
+  #about p{
+    font-size:15px;
+  }
+}
+@media (max-width: 600px){
+  .stats{
+    flex-direction:column;
+    gap:30px;
+  }
+
+  .stat-box h1{
+    font-size:42px;
+  }
+}
